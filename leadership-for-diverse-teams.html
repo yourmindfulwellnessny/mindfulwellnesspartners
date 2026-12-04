@@ -294,6 +294,26 @@ footer a:hover{color:var(--gold2)}
   .t p{font-size:1.35rem}
   .ct-card{padding:64px 0}
 }
+
+/* v28 about bio */
+.ab-role{margin:6px 0 4px;font:700 .78rem var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
+.exp-grid{align-items:start!important}
+.ab-bio{margin-top:14px;color:var(--ink);font-size:1.02rem;line-height:1.7;max-width:68ch}
+
+/* v29 */
+.ft-name{font:700 1rem var(--display);color:#f1e6ec;margin-top:12px}
+
+/* v30 footer */
+footer{padding:48px 0 22px!important}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr!important;gap:32px!important;align-items:start}
+.ft-brand img{height:54px;margin-bottom:10px}
+.ft-brand p{margin:2px 0;color:#d9cbbd}
+.ft-name{font:700 1rem var(--display)!important;color:#f6eef2!important;margin-top:4px!important}
+footer h4{margin-bottom:12px!important}
+footer li{margin-bottom:6px}
+.ft-mail{overflow-wrap:anywhere}
+.fb{margin-top:30px!important;padding-top:16px!important}
+@media (max-width:760px){.ft{grid-template-columns:1fr!important;gap:24px!important}}
 </style>
 <style>.f-cta{display:inline-block;margin-top:10px;font-weight:700;color:var(--wine,#4E1A38);text-decoration:none;border-bottom:1.5px solid currentColor}.p-cta{margin-top:16px}.inv-d{margin-top:32px;background:#FCF8F1;border:1px solid #E7DCCD;border-radius:20px;padding:18px 24px}.inv-d>summary{cursor:pointer;font-weight:700;font-size:1.1rem;color:var(--wine,#4E1A38);list-style:none}.inv-d>summary::-webkit-details-marker{display:none}.inv-d>summary:after{content:" +"}.inv-d[open]>summary:after{content:" −"}.inv-d .inv>div{background:#fff!important;border:1px solid #E7DCCD!important}.inv-d .inv p,.inv-d .inv span{color:#4A3A44!important}.inv-d .inv b{color:#4E1A38!important}.inv-d .inv strong{color:#7A3B63!important}.inv-l{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px}.inv-l li{color:#2E2228;font-size:.95rem}.inv-l b{display:block;color:var(--wine,#4E1A38)}@media(max-width:640px){.inv-l{grid-template-columns:1fr}}.f-price{display:block;margin:6px 0 8px;font-style:normal;font-weight:700;color:var(--gold2,#C9A45C);font-size:.95rem}.inv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.inv>div{background:rgba(201,164,92,.12);border:1px solid rgba(231,211,166,.45);border-radius:22px;padding:22px 24px;color:var(--ivory)}.inv b{display:block;margin-bottom:8px;font:700 1.05rem var(--display);color:var(--gold2)}.inv p{margin:0;font-size:.95rem;color:var(--ivory);opacity:.9}.inv strong{color:var(--gold2)}@media(max-width:800px){.inv{grid-template-columns:1fr}}
 /* empresas v2 · servicios, capacitación destacada, evidencia */
@@ -723,6 +743,10 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
 .pg-coh{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--white);border:1px dashed var(--lav);border-radius:18px;padding:18px 22px}
 .pg-coh p{margin:0;font-size:1rem}
 @media (max-width:960px){.pg-fmts{grid-template-columns:minmax(0,1fr)}}
+.fnd-vid{margin:0;justify-self:center;width:100%;max-width:340px}
+.fnd-vid video{display:block;width:100%;aspect-ratio:414/880;object-fit:cover;border-radius:24px;background:var(--lilac);box-shadow:0 22px 44px rgba(78,26,56,.14)}
+.fnd-vid figcaption{margin-top:12px;text-align:center;font:700 .72rem var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
+@media (max-width:960px){.fnd-vid{max-width:300px}}
 </style>
 </head>
 <body>
@@ -762,32 +786,16 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
   <div class="ct-card">
     <span class="blob hb1" style="opacity:.45"></span><span class="blob hb2" style="opacity:.2"></span>
     <div class="wrap ct-grid">
-      <div>
-        <p class="eyebrow"><span class="es">Hablemos</span><span class="en">Let’s talk</span></p>
-        <h2><span class="es">Llevemos este programa a tu equipo</span><span class="en">Let’s bring this program to your team</span></h2>
-        <p class="lead" style="margin-top:18px"><span class="es">Cuéntanos sobre tu organización. Te responderemos pronto para agendar una llamada de 20 minutos, sin compromiso.</span><span class="en">Tell us about your organization. We’ll reply promptly to schedule a 20-minute call, with no obligation.</span></p>
-        <ol class="ct-steps"><li><span class="es">Llamada de 20 minutos</span><span class="en">20-minute call</span></li><li><span class="es">Propuesta a la medida</span><span class="en">Custom proposal</span></li><li><span class="es">Programa y seguimiento</span><span class="en">Program and follow-up</span></li></ol>
-        <p class="ct-pay"><span class="es">Aceptamos facturas y órdenes de compra (purchase orders). Pago con tarjeta de crédito o transferencia bancaria (ACH).</span><span class="en">Invoices and purchase orders accepted. Pay by credit card or bank transfer (ACH).</span></p>
-        <p class="ct-pdf"><a class="es" href="empresas/capacidades-es.pdf" download hreflang="es">Descarga nuestra ficha de capacidades (PDF)</a><a class="en" href="empresas/capacidades.pdf" download hreflang="en">Download our capability statement (PDF)</a></p>
-        <div class="ct-direct">
-          <span><span class="es">Correo:</span><span class="en">Email:</span> <a href="mailto:mvillalba@mindfulwellnesspartners.com">mvillalba@mindfulwellnesspartners.com</a></span>
-          <span><span class="es">Teléfono:</span><span class="en">Phone:</span> <a href="tel:+12016799969">(201) 679-9969</a></span>
-          <span>LinkedIn: <a href="https://www.linkedin.com/services/page/0008a8348992820310/" target="_blank" rel="noopener"><span class="es">Ver servicios y reseñas</span><span class="en">View services &amp; reviews</span></a></span>
-        </div>
-      </div>
-      <form id="corpForm" novalidate>
-        <p class="f-req"><span class="es">Los campos con * son obligatorios.</span><span class="en">Fields marked * are required.</span></p>
+      <div class="ct-intro"><h2><span class="es">Llevemos este programa a tu equipo</span><span class="en">Let’s bring this program to your team</span></h2><p class="lead"><span class="es">Cuéntanos qué te gustaría mejorar. En una llamada introductoria de 20 minutos conversaremos sobre tus prioridades y exploraremos qué formato de capacitación o asesoría se ajusta a tu equipo.</span><span class="en">Tell us what you’d like to improve. In a 20-minute introductory call, we’ll discuss your priorities and explore which training or advisory format fits your team.</span></p></div>
+      <form id="corpForm" class="ct-form" novalidate>
+        <h3 class="f-h"><span class="es">Solicita una consulta</span><span class="en">Request a Consultation</span></h3>
         <div class="fr">
-          <div><label for="f-name"><span class="es">Nombre completo*</span><span class="en">Full name*</span></label><input id="f-name" name="nombre" required autocomplete="name" aria-describedby="fSt"></div>
-          <div><label for="f-job"><span class="es">Cargo</span><span class="en">Job title</span></label><input id="f-job" name="cargo" autocomplete="organization-title"></div>
+          <div><label for="f-name"><span class="es">Nombre completo *</span><span class="en">Full name *</span></label><input id="f-name" name="nombre" required autocomplete="name" aria-describedby="fSt"></div>
+          <div><label for="f-mail"><span class="es">Correo de trabajo *</span><span class="en">Work email *</span></label><input id="f-mail" name="correo" type="email" required autocomplete="email"></div>
         </div>
         <div class="fr">
-          <div><label for="f-org"><span class="es">Organización*</span><span class="en">Organization*</span></label><input id="f-org" name="organizacion" required autocomplete="organization"></div>
-          <div><label for="f-mail"><span class="es">Correo de trabajo*</span><span class="en">Work email*</span></label><input id="f-mail" name="correo" type="email" required autocomplete="email"></div>
-        </div>
-        <div class="fr">
-          <div><label for="f-tel"><span class="es">Teléfono</span><span class="en">Phone</span></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel"></div>
-          <div><label for="f-topic"><span class="es">Me interesa</span><span class="en">I’m interested in</span></label>
+          <div><label for="f-org"><span class="es">Organización *</span><span class="en">Organization *</span></label><input id="f-org" name="organizacion" required autocomplete="organization"></div>
+          <div><label for="f-topic"><span class="es">¿Qué te interesa? <small>(opcional)</small></span><span class="en">What are you interested in? <small>(optional)</small></span></label>
             <select id="f-topic" name="interes">
               <option value="" data-en="Select an option">Selecciona una opción</option>
               <option selected value="Liderazgo para equipos diversos" data-en="Leadership for Diverse Teams">Liderazgo para equipos diversos</option>
@@ -797,15 +805,16 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
               <option value="Diagnóstico organizacional" data-en="Organizational Assessment">Diagnóstico organizacional</option>
               <option value="Educación y capacitación" data-en="Education &amp; training: curriculum, train-the-trainer &amp; program design">Educación y capacitación: currículo, facilitadores y diseño de programas</option>
               <option value="Conferencia o evento" data-en="Keynote / event speaker">Conferencia o evento</option>
-              <option value="No estoy seguro" data-en="Not sure yet">Aún no lo sé</option>
+              <option value="No estoy seguro" data-en="I’m not sure yet">Aún no lo sé</option>
             </select>
           </div>
         </div>
-        <label for="f-msg"><span class="es">¿Qué necesita tu equipo?*</span><span class="en">What does your team need?*</span></label>
-        <textarea id="f-msg" name="necesidad" required></textarea>
-        <button class="btn btn-gold" type="submit" id="fBtn"><span class="es">Enviar solicitud</span><span class="en">Send request</span> <span aria-hidden="true">→</span></button>
+        <label for="f-msg"><span class="es">¿Qué te gustaría que tu equipo mejorara?</span><span class="en">What would you like your team to improve?</span></label>
+        <textarea id="f-msg" name="necesidad"></textarea>
+        <button class="btn btn-gold" type="submit" id="fBtn"><span class="es">Solicita una consulta</span><span class="en">Request a Consultation</span> <span aria-hidden="true">→</span></button>
         <div class="f-st" id="fSt" role="status" aria-live="polite"></div>
       </form>
+      <div class="ct-exp"><h3><span class="es">Qué esperar</span><span class="en">What to expect</span></h3><ol class="ct-steps"><li><span class="es">Llamada introductoria</span><span class="en">Introductory call</span></li><li><span class="es">Propuesta a la medida</span><span class="en">Tailored proposal</span></li><li><span class="es">Implementación y seguimiento</span><span class="en">Delivery and follow-up</span></li></ol><p class="ct-pdf"><a class="es" href="empresas/capacidades-es.pdf" download hreflang="es">Descarga nuestra ficha de capacidades (PDF)</a><a class="en" href="empresas/capacidades.pdf" download hreflang="en">Download our Capability Statement (PDF)</a></p></div>
     </div>
   </div>
 </section>
@@ -819,21 +828,11 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div>
-        <img src="img/logo-light.png" alt="Mindful Wellness">
-        <p><span class="es">Mindful Wellness and Coaching LLC. Capacitación bilingüe y estrategia organizacional en inglés y español.</span><span class="en">Mindful Wellness and Coaching LLC. Bilingual training and organizational strategy in English and Spanish.</span></p>
-        <p style="margin-top:10px">Wallington, New Jersey</p>
-      </div>
-      <div>
-        <h4><span class="es">Explora</span><span class="en">Explore</span></h4>
-        <ul><li><a href="./#industrias"><span class="es">A quién servimos</span><span class="en">Who We Serve</span></a></li><li><a href="./#programas"><span class="es">Programas</span><span class="en">Programs</span></a></li><li><a href="./#servicios"><span class="es">Servicios</span><span class="en">Services</span></a></li><li><a href="about.html"><span class="es">Quiénes somos</span><span class="en">About</span></a></li><li><a href="./#contacto" data-book><span class="es">Solicita una consulta</span><span class="en">Request a Consultation</span></a></li></ul>
-      </div>
-      <div>
-        <h4><span class="es">Contacto</span><span class="en">Contact</span></h4>
-        <ul><li><a href="mailto:mvillalba@mindfulwellnesspartners.com">mvillalba@mindfulwellnesspartners.com</a></li><li><a href="tel:+12016799969">(201) 679-9969</a></li><li>Wallington, NJ</li><li><a href="https://www.linkedin.com/services/page/0008a8348992820310/" target="_blank" rel="noopener"><span class="es">Servicios en LinkedIn</span><span class="en">LinkedIn services</span></a></li><li><a href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener"><span class="es">Perfil de Mónica en LinkedIn</span><span class="en">Mónica on LinkedIn</span></a></li></ul>
-      </div>
+      <div class="ft-brand"><img src="img/logo-light.png" alt="Mindful Wellness"><p class="ft-name">Mindful Wellness Partners</p><p>Wallington, NJ 07057</p><p><span class="es">Presencial y virtual en todo EE. UU.</span><span class="en">On-site and virtual nationwide</span></p></div>
+      <div><h4><span class="es">Explora</span><span class="en">Explore</span></h4><ul><li><a href="./#programas"><span class="es">Programas</span><span class="en">Programs</span></a></li><li><a href="./#servicios"><span class="es">Servicios</span><span class="en">Services</span></a></li><li><a href="./#metodo"><span class="es">Cómo trabajamos</span><span class="en">How We Work</span></a></li><li><a href="about.html"><span class="es">Quiénes somos</span><span class="en">About</span></a></li></ul></div>
+      <div><h4><span class="es">Contacto</span><span class="en">Contact</span></h4><ul><li><a class="ft-mail" href="mailto:mvillalba@mindfulwellnesspartners.com">mvillalba@mindfulwellnesspartners.com</a></li><li><a href="tel:+12016799969">(201) 679-9969</a></li><li><a href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener"><span class="es">Mónica en LinkedIn</span><span class="en">Mónica on LinkedIn</span></a></li></ul></div>
     </div>
-    <div class="fb"><span>© <span id="yr">2026</span> Mindful Wellness and Coaching LLC</span><span><span class="es">Nuestros programas no sustituyen la atención psicológica, médica, legal ni financiera.</span><span class="en">Our programs do not replace psychological, medical, legal or financial care.</span></span></div>
+    <div class="fb"><span>© <span id="yr">2026</span> Mindful Wellness Partners</span><span><span class="es">Nuestros programas no sustituyen la atención psicológica, médica, legal ni financiera.</span><span class="en">Our programs do not replace psychological, medical, legal or financial care.</span></span></div>
   </div>
 </footer>
 
