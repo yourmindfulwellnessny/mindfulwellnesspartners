@@ -728,7 +728,7 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
     </ul>
     <div class="nav-r">
       <a class="btn btn-wine" href="./#contacto" data-book><span class="es">Solicita una consulta</span><span class="en">Request a Consultation</span></a>
-      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+      <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="es" aria-pressed="false">ES</button></div>
       <button class="burger" type="button" aria-controls="menu" aria-expanded="false"><span class="es">Menú</span><span class="en">Menu</span></button>
       <a class="logo" href="./"><img src="../img/logo-partners.svg" alt="Mindful Wellness Partners"></a>
     </div>
@@ -787,15 +787,17 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
 (function(){
   var root=document.documentElement, btns=document.querySelectorAll('.lang button');
   var opts=document.querySelectorAll('#f-topic option');
-  opts.forEach(function(o){o.dataset.es=o.textContent;});
+  opts.forEach(function(o){o.dataset.en=o.textContent;});
   function set(l){
     root.setAttribute('data-lang',l); root.setAttribute('lang',l);
     btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.set===l?'true':'false');});
     opts.forEach(function(o){o.textContent=l==='en'?o.dataset.en:o.dataset.es;});
     document.title=l==='en'?'About Mónica Villalba · Mindful Wellness & Coaching':'Quiénes somos · Mónica Villalba · Mindful Wellness & Coaching';
-    try{localStorage.setItem('mw-lang',l);}catch(e){}
+    try{sessionStorage.setItem('mw-lang',l);}catch(e){}
   }
-  var saved=null; try{saved=localStorage.getItem('mw-lang');}catch(e){}
+  /* Inglés por defecto en cada visita. El español solo dura la visita en que la persona lo elige. */
+  try{localStorage.removeItem('mw-lang');}catch(e){}
+  var saved=null; try{saved=sessionStorage.getItem('mw-lang');}catch(e){}
   var q=new URLSearchParams(location.search).get('lang');
   set(q==='en'||q==='es'?q:(saved==='es'?'es':'en'));
   btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set);});});
@@ -820,7 +822,7 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
   if(window.MW_FORM_ENDPOINT) EP=window.MW_FORM_ENDPOINT; /* solo para pruebas */
   var busy=false;
   function say(html,kind){ st.className='f-st'+(kind?' '+kind:''); st.innerHTML=html; }
-  function labelsOf(){ return {nombre:'Nombre',cargo:'Cargo',organizacion:'Organización',correo:'Correo',telefono:'Teléfono',interes:'Interés',necesidad:'Necesidad'}; }
+  function labelsOf(){ if(root.getAttribute('data-lang')==='en') return {nombre:'Name',cargo:'Job title',organizacion:'Organization',correo:'Email',telefono:'Phone',interes:'Interest',necesidad:'Need'}; return {nombre:'Nombre',cargo:'Cargo',organizacion:'Organización',correo:'Correo',telefono:'Teléfono',interes:'Interés',necesidad:'Necesidad'}; }
   f.querySelectorAll('input,textarea').forEach(function(el){ el.addEventListener('input',function(){ if(el.checkValidity()) el.removeAttribute('aria-invalid'); }); });
   f.addEventListener('submit',function(e){
     e.preventDefault();
@@ -833,7 +835,7 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
       bad[0].focus(); return;
     }
     var d=new FormData(f), lab=labelsOf(), lines=[];
-    d.forEach(function(v,k){ if(v) lines.push((lab[k]||k)+': '+v); });
+    d.forEach(function(v,k){ if(!v) return; if(en&&k==='interes'){var sel=f.elements.interes;v=sel.options[sel.selectedIndex].text;} lines.push((lab[k]||k)+': '+v); });
     var o={lead_id:'MW-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),formulario:'contacto-empresas',programa:'Propuesta corporativa · '+(d.get('interes')||'Sin especificar'),estado:'completo',idioma_web:en?'EN':'ES',pagina:location.pathname,email:d.get('correo')||'',whatsapp:d.get('telefono')||''};
     d.forEach(function(v,k){ if(k!=='correo'&&k!=='telefono') o[k]=v; });
     var body=new URLSearchParams(); Object.keys(o).forEach(function(k){ body.append(k,o[k]); });

@@ -39,9 +39,9 @@ html[data-lang="es"] .en,html[data-lang="en"] .es{display:none}
   <button class="lang" type="button" id="lg"><span class="es">English</span><span class="en">Español</span></button>
 </main>
 <script>
-(function(){var h=document.documentElement,l;try{l=localStorage.getItem('mw-lang')}catch(e){}
+(function(){var h=document.documentElement,l;try{localStorage.removeItem('mw-lang')}catch(e){}try{l=sessionStorage.getItem('mw-lang')}catch(e){}
 if(l!=='es')l='en';set(l);
-function set(x){h.setAttribute('data-lang',x);h.lang=x;try{localStorage.setItem('mw-lang',x)}catch(e){}}
+function set(x){h.setAttribute('data-lang',x);h.lang=x;try{sessionStorage.setItem('mw-lang',x)}catch(e){}}
 document.getElementById('lg').onclick=function(){set(h.getAttribute('data-lang')==='es'?'en':'es')};})();
 </script>
 </body>
