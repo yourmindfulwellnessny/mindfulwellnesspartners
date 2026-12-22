@@ -1,0 +1,16 @@
+{
+  "id": "/card/share/",
+  "name": "My Card · Mindful Wellness Partners",
+  "short_name": "My Card",
+  "start_url": "/card/share/",
+  "scope": "/card/share/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFBF8",
+  "theme_color": "#FDFBF8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -3,13 +3,16 @@ VERSION:3.0
 N:Villalba;Mónica;;;
 FN:Mónica Villalba
 ORG:Mindful Wellness Partners
-TITLE:Founder
-TEL;TYPE=WORK,VOICE:+12016799969
+TITLE:Founder & Managing Director
+TEL;TYPE=CELL,VOICE:+12016799969
 EMAIL;TYPE=WORK:mvillalba@mindfulwellnesspartners.com
 URL:https://www.mindfulwellnesspartners.com
+item1.URL:https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116
+item1.X-ABLabel:LinkedIn
+item2.URL:https://wa.me/12016799969
+item2.X-ABLabel:WhatsApp
 ADR;TYPE=WORK:;;;Bergen County;NJ;;USA
 NOTE:Strategic Leadership · Team Development · Bilingual (English · Español). NJ Certified MWBE & SBE · NJSTART Registered Vendor.
-
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJCh
  QODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChM
  KChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo

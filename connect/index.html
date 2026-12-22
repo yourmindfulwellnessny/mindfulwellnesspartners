@@ -32,7 +32,7 @@ header img{width:168px;height:auto;display:block}
 .lang button{min-width:44px;min-height:44px;border:0;border-bottom:2px solid transparent;background:none;font:600 .85rem "Outfit",sans-serif;letter-spacing:.08em;color:var(--muted);cursor:pointer}
 .lang button[aria-pressed=true]{color:var(--wine);border-color:var(--gold)}
 .vid{position:relative}
-.vid video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%;border-radius:10px;background:var(--wine)}
+.vid video{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:center 30%;border-radius:10px;background:var(--wine)}
 .vid button{position:absolute;right:8px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:var(--wine);color:#fff;cursor:pointer;display:grid;place-items:center}
 .vid .pl,.vid.off .pa{display:none}.vid.off .pl{display:block}
 h1{font:600 1.85rem/1.18 "Playfair Display",serif;color:var(--wine);margin-top:20px;text-wrap:balance}
@@ -60,6 +60,7 @@ footer .who{color:var(--wine);font-weight:700}
 footer .lk{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;margin:6px 0}
 footer .lk a{display:inline-flex;align-items:center;min-height:44px;color:var(--wine);font-weight:600}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-height:620px){.vid video{aspect-ratio:3/1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -76,11 +77,11 @@ footer .lk a{display:inline-flex;align-items:center;min-height:44px;color:var(--
 <p class="sub"><span class="en">Leadership, training and well-being, in English and Spanish</span><span class="es">Liderazgo, capacitación y bienestar, en inglés y español</span></p>
 
 <nav aria-label="Options">
-<a class="b main" href="#contact" id="b-call"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span><span class="en">Book a 20-minute call<small>Tell us about your team</small></span><span class="es">Agenda una llamada de 20 minutos<small>Cuéntanos sobre tu equipo</small></span></span></a>
+<a class="b main" data-after="vcf" href="/card/contact.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6M18 8v6M15 11h6"/></svg><span><span class="en">Save my contact<small>Add Mónica Villalba to your phone</small></span><span class="es">Guarda mi contacto<small>Agrega a Mónica Villalba a tu teléfono</small></span></span></a>
+<a class="b" href="#contact" id="b-call"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span><span class="en">Book a 20-minute call<small>Tell us about your team</small></span><span class="es">Agenda una llamada de 20 minutos<small>Cuéntanos sobre tu equipo</small></span></span></a>
 <a class="b" href="/#programas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M3 19c0-3 2.4-5 5.500-5s5.500 2 5.500 5M16 14.500c2.800 0 5 1.700 5 4.500"/></svg><span><span class="en">See our programs<small>Four programs for organizations</small></span><span class="es">Conoce nuestros programas<small>Cuatro programas para organizaciones</small></span></span></a>
 <a class="b en" data-after="pdf" href="/empresas/capacidades.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M13 11v6M10.500 14.500L13 17l2.500-2.500"/></svg><span>Download our capability statement<small>PDF with services, codes and certifications</small></span></a>
 <a class="b es" data-after="pdf" href="/empresas/capacidades-es.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M13 11v6M10.500 14.500L13 17l2.500-2.500"/></svg><span>Descarga la ficha de capacidades<small>PDF con servicios, códigos y certificaciones</small></span></a>
-<a class="b" data-after="vcf" href="/card/contact.vcf" download="Monica-Villalba-Mindful-Wellness-Partners.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6M18 8v6M15 11h6"/></svg><span><span class="en">Save my contact<small>Add Mónica Villalba to your phone</small></span><span class="es">Guarda mi contacto<small>Agrega a Mónica Villalba a tu teléfono</small></span></span></a>
 </nav>
 
 <section id="contact" aria-labelledby="ch">
@@ -99,7 +100,7 @@ footer .lk a{display:inline-flex;align-items:center;min-height:44px;color:var(--
 </section>
 </main>
 <footer>
-<p class="who">Mónica Villalba, Founder</p>
+<p class="who">Mónica Villalba, Founder &amp; Managing Director</p>
 <div class="lk"><a href="tel:+12016799969">(201) 679-9969</a><a href="https://wa.me/12016799969" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:mvillalba@mindfulwellnesspartners.com">mvillalba@mindfulwellnesspartners.com</a></div>
 <p>NJ Certified MWBE and SBE · Bergen County, New Jersey</p>
 </footer>
