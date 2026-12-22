@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect with Mindful Wellness Partners</title>
+<meta name="description" content="Bilingual leadership, training and well-being programs for organizations. Book a 20-minute call, see our programs or download our capability statement.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Connect with Mindful Wellness Partners">
+<meta property="og:description" content="Bilingual leadership, training and well-being programs for organizations.">
+<meta property="og:image" content="https://www.mindfulwellnesspartners.com/img/og-partners-v3-en.jpg">
+<meta property="og:url" content="https://www.mindfulwellnesspartners.com/connect/">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Cormorant+Garamond:ital,wght@1,500&family=Outfit:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  PÁGINA DEL QR. Las tarjetas llevan a /card/ y el banner a /banner/; las dos abren esta página.
+  Para cambiar botones, video o textos se edita SOLO este archivo; el QR impreso no cambia.
+  Material nuevo: copiar la carpeta /banner/ con otro nombre, cambiar "from=" y agregarlo a SRC abajo.
+-->
+<style>
+:root{--ivory:#FDFBF8;--wine:#4E1A38;--wine2:#6B2A4E;--gold:#C9A45C;--lilac:#F3EDF6;--ink:#231A1F;--muted:#6E6369;--line:#E6DDD3}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 1.05rem/1.55 "Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html[data-lang=es] .en,html[data-lang=en] .es{display:none!important}
+.wrap{max-width:520px;margin:0 auto;padding:16px 20px 40px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+header img{width:168px;height:auto;display:block}
+.lang{display:flex;gap:4px}
+.lang button{min-width:44px;min-height:44px;border:0;border-bottom:2px solid transparent;background:none;font:600 .85rem "Outfit",sans-serif;letter-spacing:.08em;color:var(--muted);cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--wine);border-color:var(--gold)}
+.vid{position:relative}
+.vid video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%;border-radius:10px;background:var(--wine)}
+.vid button{position:absolute;right:8px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:var(--wine);color:#fff;cursor:pointer;display:grid;place-items:center}
+.vid .pl,.vid.off .pa{display:none}.vid.off .pl{display:block}
+h1{font:600 1.85rem/1.18 "Playfair Display",serif;color:var(--wine);margin-top:20px;text-wrap:balance}
+.sub{font:italic 500 1.35rem/1.3 "Cormorant Garamond",serif;color:var(--wine2);margin-top:6px}
+nav{display:grid;gap:12px;margin-top:22px}
+.b{display:flex;align-items:center;gap:16px;min-height:68px;padding:12px 18px;border:1.5px solid var(--wine);border-radius:10px;background:#fff;color:var(--wine);text-decoration:none;font:600 1.08rem/1.25 "Outfit",sans-serif}
+.b small{display:block;font:400 .92rem/1.35 "Nunito Sans",sans-serif;color:var(--muted);margin-top:2px}
+.b svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.b:hover{background:var(--lilac)}
+.b.main{background:var(--wine);color:#fff}.b.main small{color:#F3EDF6}.b.main:hover{background:var(--wine2)}
+#contact{margin-top:34px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:8px}
+h2{font:600 1.5rem/1.2 "Playfair Display",serif;color:var(--wine)}
+#contact>p{color:var(--muted);margin-top:6px}
+.thanks{background:var(--lilac);border-left:3px solid var(--gold);padding:12px 14px;margin-bottom:18px;color:var(--wine)}
+label{display:block;font:600 .95rem "Outfit",sans-serif;color:var(--wine);margin:16px 0 6px}
+label small{font-weight:500;color:var(--muted)}
+input,textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid #9b8b93;border-radius:8px;background:#fff;color:var(--ink);font:400 1rem "Nunito Sans",sans-serif}
+textarea{min-height:84px;resize:vertical}
+[aria-invalid=true]{border:2px solid #A3223A}
+.send{width:100%;min-height:56px;margin-top:20px;border:0;border-radius:10px;background:var(--wine);color:#fff;font:600 1.08rem "Outfit",sans-serif;cursor:pointer}
+.send:hover{background:var(--wine2)}.send:disabled{opacity:.6}
+#st{margin-top:14px}#st.ok{background:var(--lilac);padding:14px;color:var(--wine)}#st.err{color:#A3223A}#st a{color:inherit}
+footer{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);text-align:center;font-size:.95rem;color:var(--muted)}
+footer .who{color:var(--wine);font-weight:700}
+footer .lk{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;margin:6px 0}
+footer .lk a{display:inline-flex;align-items:center;min-height:44px;color:var(--wine);font-weight:600}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="es" aria-pressed="false">ES</button></div>
+  <a href="/"><img src="/img/logo-partners.svg" alt="Mindful Wellness Partners"></a>
+</header>
+<main>
+<div class="vid" id="vid"><video src="intro.mp4" poster="/img/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+<button type="button" id="vb" aria-label="Pause video"><svg class="pa" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="pl" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button></div>
+<h1><span class="en">Build teams that feel valued and choose to stay</span><span class="es">Crea equipos que se sienten valorados y deciden quedarse</span></h1>
+<p class="sub"><span class="en">Leadership, training and well-being, in English and Spanish</span><span class="es">Liderazgo, capacitación y bienestar, en inglés y español</span></p>
+
+<nav aria-label="Options">
+<a class="b main" href="#contact" id="b-call"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span><span class="en">Book a 20-minute call<small>Tell us about your team</small></span><span class="es">Agenda una llamada de 20 minutos<small>Cuéntanos sobre tu equipo</small></span></span></a>
+<a class="b" href="/#programas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M3 19c0-3 2.4-5 5.500-5s5.500 2 5.500 5M16 14.500c2.800 0 5 1.700 5 4.500"/></svg><span><span class="en">See our programs<small>Four programs for organizations</small></span><span class="es">Conoce nuestros programas<small>Cuatro programas para organizaciones</small></span></span></a>
+<a class="b en" data-after="pdf" href="/empresas/capacidades.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M13 11v6M10.500 14.500L13 17l2.500-2.500"/></svg><span>Download our capability statement<small>PDF with services, codes and certifications</small></span></a>
+<a class="b es" data-after="pdf" href="/empresas/capacidades-es.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M13 11v6M10.500 14.500L13 17l2.500-2.500"/></svg><span>Descarga la ficha de capacidades<small>PDF con servicios, códigos y certificaciones</small></span></a>
+<a class="b" data-after="vcf" href="/card/contact.vcf" download="Monica-Villalba-Mindful-Wellness-Partners.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6M18 8v6M15 11h6"/></svg><span><span class="en">Save my contact<small>Add Mónica Villalba to your phone</small></span><span class="es">Guarda mi contacto<small>Agrega a Mónica Villalba a tu teléfono</small></span></span></a>
+</nav>
+
+<section id="contact" aria-labelledby="ch">
+<p class="thanks" id="thanks" hidden></p>
+<h2 id="ch"><span class="en">Let’s talk about your team</span><span class="es">Hablemos de tu equipo</span></h2>
+<p><span class="en">Leave your details and Mónica will write to you to set up the call.</span><span class="es">Déjanos tus datos y Mónica te escribirá para coordinar la llamada.</span></p>
+<form id="f" novalidate>
+<label for="n"><span class="en">Full name</span><span class="es">Nombre completo</span></label><input id="n" name="nombre" required autocomplete="name">
+<label for="e"><span class="en">Work email</span><span class="es">Correo de trabajo</span></label><input id="e" name="email" type="email" required autocomplete="email">
+<label for="o"><span class="en">Organization</span><span class="es">Organización</span></label><input id="o" name="organizacion" required autocomplete="organization">
+<label for="p"><span class="en">Phone <small>(optional)</small></span><span class="es">Teléfono <small>(opcional)</small></span></label><input id="p" name="whatsapp" type="tel" autocomplete="tel">
+<label for="m"><span class="en">What would you like to improve? <small>(optional)</small></span><span class="es">¿Qué te gustaría mejorar? <small>(opcional)</small></span></label><textarea id="m" name="necesidad"></textarea>
+<button class="send" id="sb"><span class="en">Request my call</span><span class="es">Solicitar mi llamada</span></button>
+<div id="st" role="status" aria-live="polite"></div>
+</form>
+</section>
+</main>
+<footer>
+<p class="who">Mónica Villalba, Founder</p>
+<div class="lk"><a href="tel:+12016799969">(201) 679-9969</a><a href="https://wa.me/12016799969" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:mvillalba@mindfulwellnesspartners.com">mvillalba@mindfulwellnesspartners.com</a></div>
+<p>NJ Certified MWBE and SBE · Bergen County, New Jersey</p>
+</footer>
+</div>
+<script>
+(function(){
+  var SRC={card:'QR tarjeta',banner:'QR banner'}; /* materiales impresos que se miden */
+  var EP='https://script.google.com/macros/s/AKfycbz141S5kd1EB4TkI7P4qvKiPAe9HOtjvEEaZGB6x2QLbV8DkBKsr475rgEBuXXHPBz-HQ/exec';
+  var r=document.documentElement,$=function(i){return document.getElementById(i);},q=new URLSearchParams(location.search);
+  function get(k){try{return sessionStorage.getItem(k);}catch(e){return null;}}
+  function put(k,v){try{sessionStorage.setItem(k,v);}catch(e){}}
+  function en(){return r.getAttribute('data-lang')==='en';}
+  var origen=Object.prototype.hasOwnProperty.call(SRC,q.get('from'))?SRC[q.get('from')]:(get('mw-src')||'Página connect'); put('mw-src',origen);
+  /* idioma: siempre inglés al llegar; español solo durante la visita si la persona lo elige */
+  var bs=document.querySelectorAll('.lang button'),after='';
+  function thanks(){if(!after)return;$('thanks').hidden=false;$('thanks').textContent=after==='pdf'?(en()?'Your capability statement is open. Would you like to talk it through?':'Tu ficha de capacidades está abierta. ¿Quieres que la conversemos?'):(en()?'Thank you for saving my contact. May I have yours?':'Gracias por guardar mi contacto. ¿Me compartes el tuyo?');}
+  function lab(){$('vb').setAttribute('aria-label',$('vid').classList.contains('off')?(en()?'Play video':'Reproducir video'):(en()?'Pause video':'Pausar video'));}
+  function set(l){r.setAttribute('data-lang',l);r.lang=l;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false');});document.title=l==='en'?'Connect with Mindful Wellness Partners':'Conecta con Mindful Wellness Partners';put('mw-lang',l);thanks();lab();}
+  var l=q.get('lang')||get('mw-lang'); set(l==='es'?'es':'en');
+  bs.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set);});});
+  /* video */
+  var v=$('vid').querySelector('video');
+  function off(x){$('vid').classList.toggle('off',x);if(x)v.pause();else{var p=v.play();if(p)p.catch(function(){$('vid').classList.add('off');lab();});}lab();}
+  $('vb').addEventListener('click',function(){off(!$('vid').classList.contains('off'));});
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');off(true);}
+  /* después de descargar el PDF o guardar el contacto, invita al formulario */
+  document.querySelectorAll('[data-after]').forEach(function(a){a.addEventListener('click',function(){after=a.dataset.after;thanks();setTimeout(function(){$('contact').scrollIntoView();},900);});});
+  /* formulario: solo dice "recibido" si el servidor responde "ok" */
+  var f=$('f'),st=$('st'),busy=false;
+  function say(h,k){st.className=k||'';st.innerHTML=h;}
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault(); if(busy)return;
+    var bad=[].filter.call(f.querySelectorAll('[required]'),function(i){var ok=i.value.trim()&&i.checkValidity();if(ok)i.removeAttribute('aria-invalid');else i.setAttribute('aria-invalid','true');return !ok;});
+    if(bad.length){var m=bad[0].type==='email'&&bad[0].value.trim();say(m?(en()?'Please enter a valid email.':'Escribe un correo válido.'):(en()?'Please complete your name, email and organization.':'Completa tu nombre, correo y organización.'),'err');bad[0].focus();return;}
+    var o={lead_id:'MW-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),formulario:'contacto-empresas',programa:'Llamada de 20 minutos · '+origen,estado:'completo',idioma_web:en()?'EN':'ES',pagina:location.pathname,origen:origen},lines=[];
+    var names=en()?{nombre:'Name',email:'Email',organizacion:'Organization',whatsapp:'Phone',necesidad:'Need'}:{nombre:'Nombre',email:'Correo',organizacion:'Organización',whatsapp:'Teléfono',necesidad:'Necesidad'};
+    new FormData(f).forEach(function(x,k){o[k]=x;if(x)lines.push(names[k]+': '+x);});
+    busy=true;$('sb').disabled=true;say(en()?'Sending…':'Enviando…');
+    var c=new AbortController(),t=setTimeout(function(){c.abort();},20000);
+    fetch(EP,{method:'POST',body:new URLSearchParams(o),signal:c.signal}).then(function(x){return x.ok?x.text():Promise.reject();}).then(function(x){
+      if((x||'').trim()!=='ok')throw 0; f.reset();
+      say(en()?'<b>Request received.</b> Thank you. Mónica will write to you to set up the call.':'<b>Solicitud recibida.</b> Gracias. Mónica te escribirá para coordinar la llamada.','ok');
+    }).catch(function(){
+      var mail='mailto:mvillalba@mindfulwellnesspartners.com?subject='+encodeURIComponent(en()?'20-minute call request':'Solicitud de llamada de 20 minutos')+'&body='+encodeURIComponent(lines.join('\n'));
+      say((en()?'<b>We could not confirm your request was sent.</b> Please try again or ':'<b>No pudimos confirmar el envío.</b> Inténtalo de nuevo o ')+'<a href="'+mail.replace(/"/g,'%22').replace(/'/g,'%27')+'">'+(en()?'send it by email':'envíala por correo')+'</a>.','err');
+    }).then(function(){clearTimeout(t);busy=false;$('sb').disabled=false;});
+  });
+})();
+</script>
+</body>
+</html>

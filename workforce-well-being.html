@@ -947,6 +947,7 @@ h1,h2,.hero h1{font-family:"Playfair Display",Georgia,serif}
     d.forEach(function(v,k){ if(!v) return; if(en&&k==='interes'){var sel=f.elements.interes;v=sel.options[sel.selectedIndex].text;} lines.push((lab[k]||k)+': '+v); });
     var o={lead_id:'MW-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),formulario:'programa-workforce-well-being',programa:'Propuesta corporativa · '+(d.get('interes')||'Sin especificar'),estado:'completo',idioma_web:en?'EN':'ES',pagina:location.pathname,email:d.get('correo')||'',whatsapp:d.get('telefono')||''};
     d.forEach(function(v,k){ if(k!=='correo'&&k!=='telefono') o[k]=v; });
+    try{var src=sessionStorage.getItem('mw-src');if(src)o.origen=src;}catch(e){}
     var body=new URLSearchParams(); Object.keys(o).forEach(function(k){ body.append(k,o[k]); });
     busy=true; btn.disabled=true; btn.setAttribute('aria-busy','true');
     say(en?'Sending your request…':'Enviando tu solicitud…','');
