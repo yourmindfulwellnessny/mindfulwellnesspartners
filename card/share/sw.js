@@ -1,6 +1,6 @@
 /* Guarda "My Card" en el teléfono para que el QR abra sin internet.
    Al cambiar cualquier archivo de esta carpeta, subir el número de versión. */
-var CACHE='mwp-card-v1';
+var CACHE='mwp-card-v2';
 var FILES=['./','logo.png','photo.jpg','playfair.woff2','cormorant.woff2','cormorant-italic.woff2','manifest.webmanifest','icon-192.png','icon-180.png'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(FILES.map(function(f){return new Request(f,{cache:'reload'});}));}).then(function(){return self.skipWaiting();}));
